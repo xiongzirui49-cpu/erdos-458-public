@@ -1,0 +1,17 @@
+issn	title	publisher_registered	local_msc_seed	source	evidence
+0003-486X	Annals of Mathematics	Annals of Mathematics	00	https://api.crossref.org/journals/0003-486X	metadata-only
+0020-9910	Inventiones mathematicae	Springer-Verlag	00	https://api.crossref.org/journals/0020-9910	metadata-only
+0894-0347	Journal of the American Mathematical Society	American Mathematical Society	00	https://api.crossref.org/journals/0894-0347	metadata-only
+0012-7094	Duke Mathematical Journal	Duke University Press	00	https://api.crossref.org/journals/0012-7094	metadata-only
+0012-9593	Annales Scientifiques de l École Normale Supérieure	Societe Mathematique de France	00	https://api.crossref.org/journals/0012-9593	metadata-only
+0001-8708	Advances in Mathematics	Elsevier	00	https://api.crossref.org/journals/0001-8708	metadata-only
+0022-314X	Journal of Number Theory	Elsevier	11	https://api.crossref.org/journals/0022-314X	metadata-only
+0021-8693	Journal of Algebra	Elsevier	13,16,20	https://api.crossref.org/journals/0021-8693	metadata-only
+0002-9327	American Journal of Mathematics	Project MUSE	00	https://api.crossref.org/journals/0002-9327	metadata-only
+0091-1798	The Annals of Probability	Institute of Mathematical Statistics	60	https://api.crossref.org/journals/0091-1798	metadata-only
+1052-6234	SIAM Journal on Optimization	Society for Industrial and Applied Mathematics	90	https://api.crossref.org/journals/1052-6234	metadata-only
+0363-0129	SIAM Journal on Control and Optimization	Society for Industrial and Applied Mathematics	49,93	https://api.crossref.org/journals/0363-0129	metadata-only
+1095-0761	Advances in Theoretical and Mathematical Physics	International Press of Boston, Inc.	81,83	https://api.crossref.org/journals/1095-0761	metadata-only
+0036-1399	SIAM Journal on Applied Mathematics	Society for Industrial and Applied Mathematics	35,65	https://api.crossref.org/journals/0036-1399	metadata-only
+0090-5364	The Annals of Statistics	Institute of Mathematical Statistics	62	https://api.crossref.org/journals/0090-5364	metadata-only
+0167-7152	Statistics & Probability Letters	Elsevier	62	https://api.crossref.org/journals/0167-7152	metadata-only
