@@ -15,4 +15,4 @@
 | [jetc](https://dblp.org/db/journals/jetc/index.html) | ACM Journal on Emerging Technologies in Computing Systems | 1550-4832 | 1550-4840 | 期刊 |
 | [loplas](https://dblp.org/db/journals/loplas/index.html) | ACM Letters on Programming Languages and Systems | 1057-4514 | 1557-7384 | 期刊；1994 停刊 |
 
-覆盖：两批合计 20 个不同的 DBLP 源键。下批从目录位置第 21 项 ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 开始；第 24 项 SIGACCESS 与第一批重复，第 39 项以前另有 TACCESS 别名需要按源键去重，目录动态调整时以实际连续位置和源键检查为准。首 100 项尚未完成，完整全集总数未取得。本批只计 10 个实录源键，不称净新增 10 种期刊。OpenAI math history.md 本次实际读回 blob 623e1a932705c7ff36aea3494a0bfc84e747652c（最新公告 2026-12-19），未发现新的公告级证据；不以公告本身充当 Lean 核验。
+覆盖：两批合计 20 个不同的 DBLP 源键。下批从目录位置第 21 项 ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 开始；后续 SIGACCESS 与 TACCESS 别名均与第一批重复，需要按源键去重，目录动态调整时以实际连续位置和源键检查为准。首 100 项尚未完成，完整全集总数未取得。本批只计 10 个实录源键，不称净新增 10 种期刊。OpenAI math history.md 本次实际读回 blob 623e1a932705c7ff36aea3494a0bfc84e747652c（最新公告 2026-12-19），未发现新的公告级证据；不以公告本身充当 Lean 核验。
